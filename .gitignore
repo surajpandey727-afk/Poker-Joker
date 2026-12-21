@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-gas
+e2e/screenshots
+.env
+.env.local
+*.log
+.DS_Store
